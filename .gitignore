@@ -1,0 +1,21 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# IntelliJ IDEA
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+*.iml
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# IntelliJ database connection files (contain local DB settings)
+.idea/dataSources*
+.idea/sqldialects.xml
+.idea/data_source_mapping.xml

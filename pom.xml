@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>il.ac.braude</groupId>
+    <artifactId>smart-campus-ex7-parent</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <name>Smart Campus Parking - Exercise 7 (Hibernate / JPA Persistence Swap)</name>
+
+    <modules>
+        <!-- Layer 1 & 2: Standalone reusable communication framework (UNTOUCHED from Ex5) -->
+        <module>braude-ocsf-plus</module>
+        <!-- Layer 3: Shared domain DTOs & MessageType (UNTOUCHED from Ex5) -->
+        <module>parking-common</module>
+        <!-- Layer 3: Server + Hibernate/JPA Repository (Swapping JDBC -> JPA behind ParkingSpotRepository!) -->
+        <module>parking-server</module>
+        <!-- Layer 3 & 4: Async Client Gateway + JavaFX 25 GUI (SOLVED from Ex6 - ZERO edits in Ex7!) -->
+        <module>parking-client</module>
+    </modules>
+</project>
